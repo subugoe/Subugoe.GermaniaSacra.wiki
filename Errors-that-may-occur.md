@@ -1,0 +1,1 @@
+if an exception with something like Flow invalid root path occurs, mainly the opcache has to be reset. This can be done with the function opcache_reset() or by calling the script /ocpache.php on the domain.
