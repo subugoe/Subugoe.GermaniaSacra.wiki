@@ -1,3 +1,61 @@
 ======
 Routes
 ======
+```
+#                                                                        #
+# Routes configuration                                                   #
+#                                                                        #
+# This file contains the configuration for the MVC router.               #
+# Just add your own modifications as necessary.                          #
+#                                                                        #
+# Please refer to the Flow manual for possible configuration options.   #
+#                                                                        #
+
+##
+# Subroutes from the Welcome package.
+#
+# If the package "Welcome" is installed, its fallback route will point to an
+# informative welcome screen.
+# Flow subroutes
+#
+-
+  name: 'Login'
+  uriPattern: '<LoginSubroutes>'
+  subRoutes:
+    LoginSubroutes:
+      package: Flow.Login
+
+-
+  name: 'Kloster'
+  uriPattern: '<KlosterSubroutes>'
+  defaults:
+    '@package': 'Subugoe.GermaniaSacra'
+    '@format':  'html'
+  subRoutes:
+    'KlosterSubroutes':
+      package: 'Subugoe.GermaniaSacra'
+
+-
+  name: 'Flow'
+  uriPattern: '<FlowSubroutes>'
+  defaults:
+    '@format': 'html'
+  subRoutes:
+    FlowSubroutes:
+      package: TYPO3.Flow
+
+-
+  name: 'AccountManagement'
+  uriPattern: '<AccountManagementSubroutes>'
+  subRoutes:
+    AccountManagementSubroutes:
+      package: TYPO3.AccountManagement
+-
+  name: 'Authentication'
+  uriPattern: 'login(/{@action}.{@format})'
+  defaults:
+    '@package':    'Flow.Login'
+    '@controller': 'Login'
+    '@action':     'index'
+    '@format':     'html'
+```
