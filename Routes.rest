@@ -19,11 +19,21 @@ Routes
 # Flow subroutes
 #
 -
-  name: 'Login'
-  uriPattern: '<LoginSubroutes>'
-  subRoutes:
-    LoginSubroutes:
-      package: Flow.Login
+  name: 'Authentication'
+  uriPattern: 'login(/{@action}.{@format})'
+  defaults:
+    '@package':    'Flow.Login'
+    '@controller': 'Login'
+    '@action':     'index'
+    '@format':     'html'
+
+-
+  name: 'Logout'
+  uriPattern: 'logout'
+  defaults:
+    '@package':    'Flow.Login'
+    '@controller': 'Login'
+    '@action':     'logout'
 
 -
   name: 'Kloster'
@@ -43,19 +53,4 @@ Routes
   subRoutes:
     FlowSubroutes:
       package: TYPO3.Flow
-
--
-  name: 'AccountManagement'
-  uriPattern: '<AccountManagementSubroutes>'
-  subRoutes:
-    AccountManagementSubroutes:
-      package: TYPO3.AccountManagement
--
-  name: 'Authentication'
-  uriPattern: 'login(/{@action}.{@format})'
-  defaults:
-    '@package':    'Flow.Login'
-    '@controller': 'Login'
-    '@action':     'index'
-    '@format':     'html'
 ```
