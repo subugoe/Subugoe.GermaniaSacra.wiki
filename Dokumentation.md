@@ -25,7 +25,7 @@ Wenn nur einzelne Datensätze angelegt werden sollen, kann das über das FE erfo
 > Bitte Beachten: Es gibt keine Dublettenerkennung. Wenn Datensätze importiert werden, die es bereits gibt, 
 > wird ein weiterer Eintrag in die Bibliographie geschrieben.
 
-
+Für einen Import muss man wie oben genannt vorgehen. Einloggen ins BE und FE mit https aufrufen. Unten auf der Seite befindet sich die Möglichkeit zum Import.
 
 ____
 
