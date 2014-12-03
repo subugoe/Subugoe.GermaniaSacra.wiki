@@ -22,7 +22,8 @@ Genutzt wird die Onlinbibliographie, die im Seitenbaum beim Vorhaben liegt und d
 #### Einzelne Datensätze
 Wenn nur einzelne Datensätze angelegt werden sollen, kann das über das FE erfolgen. Dabei ist eine Voraussetzung, dass man Redakteurin/Redakteur im BE eingeloggt ist und die Seite im FE mit https aufruft (<https://adw-goe.de/index.php?id=588>). 
 #### Import von mehreren Datensätzen im BibTeX Format
-!!! Bitte Beachten: Es gibt keine Dublettenerkennung. Wenn Datensätze importiert werden, die es bereits gibt, wird ein weiterer Eintrag in die Bibliographie geschrieben!!!
+> Bitte Beachten: Es gibt keine Dublettenerkennung. Wenn Datensätze importiert werden, die es bereits gibt, 
+> wird ein weiterer Eintrag in die Bibliographie geschrieben.
 
 
 
