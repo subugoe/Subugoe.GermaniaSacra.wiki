@@ -53,4 +53,8 @@ ____
 * das Fragezeichen (?) für genau ein Zeichen
 * das Sternchen (*) bzw. das Prozentzeichen (%) für beliebig viele (auch null) Zeichen
 
+_____
+# Karte
+
+
 
