@@ -14,7 +14,7 @@ ____
 
 # Inkrementeller Import
 
-
+____
 # SOLR
 
 find Extension allgemein: https://github.com/subugoe/typo3-find#find
@@ -23,7 +23,7 @@ TYPO3 find Konfiguration für Germania Sacra: https://github.com/ssp/typo3-find-
 
 SOLR: http://adw-dev.tc.sub.uni-goettingen.de/solr/#/
 
-
+____
 # Suche
 ## Suchfunktionen
 
