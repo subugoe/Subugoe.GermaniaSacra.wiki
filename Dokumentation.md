@@ -59,3 +59,6 @@ _____
 
 _____
 # Linked Data
+Allgemein:
+
+Anpassen des Formats: Die Anpassungen können nur durch die SUB vorgenommen werden.
