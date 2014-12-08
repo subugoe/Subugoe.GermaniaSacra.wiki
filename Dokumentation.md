@@ -16,7 +16,7 @@ Dazu muss ein FORK des Repositoriums https://github.com/subugoe/typo3-tmpl_adw a
 
 Die Literatur für die Klosterdatenbank wird über die Bib-Extension im AdW-Portal verwaltet. 
 
-Genutzt wird die Onlinbibliographie, die im Seitenbaum beim Vorhaben liegt und die ID 588 hat. Die gesamten Einträge daraus sind für die Klosterdatenbank zu nutzen. Änderungen und Anlegen von neuen Datensätzen erfolgt über das AdW-Portal.
+Genutzt wird die Onlinbibliographie, die im Seitenbaum beim Vorhaben liegt und die ID 588 hat. Die gesamten Einträge daraus sind für die Klosterdatenbank zu nutzen. Änderungen und Anlegen von neuen Datensätzen erfolgt über das AdW-Portal. Die Seite "Bibliographieinterface" (ID=654) ist für die Darstellung im BE notwendig und darf nicht verändert oder gelöscht werden.
 
 ### Anlegen von neuen Datensätzen
 #### Einzelne Datensätze
@@ -26,6 +26,8 @@ Wenn nur einzelne Datensätze angelegt werden sollen, kann das über das FE erfo
 > wird ein weiterer Eintrag in die Bibliographie geschrieben.
 
 Für einen Import muss man wie oben genannt vorgehen. Einloggen ins BE und FE mit https aufrufen. Unten auf der Seite befindet sich die Möglichkeit zum Import.
+
+
 
 ____
 
