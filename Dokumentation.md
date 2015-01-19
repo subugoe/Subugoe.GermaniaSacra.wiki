@@ -30,6 +30,7 @@ Für einen Import muss man wie oben genannt vorgehen. Einloggen ins BE und FE mi
 ____
 # Datenmodell
 
+![](diagram.png)
 ____
 
 # Inkrementeller Import
