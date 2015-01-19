@@ -27,7 +27,8 @@ Wenn nur einzelne Datensätze angelegt werden sollen, kann das über das FE erfo
 
 Für einen Import muss man wie oben genannt vorgehen. Einloggen ins BE und FE mit https aufrufen. Unten auf der Seite befindet sich die Möglichkeit zum Import.
 
-
+____
+# Datenmodell
 
 ____
 
@@ -55,12 +56,19 @@ ____
 * das Fragezeichen (?) für genau ein Zeichen
 * das Sternchen (*) bzw. das Prozentzeichen (%) für beliebig viele (auch null) Zeichen
 
+## erweiterte Suche
+
 _____
 # Karte
 
+* Welches Kartenmaterial wird genutzt (FE und BE)? 
+* Welche Lizenzen?
 
 _____
 # Linked Data
 Allgemein:
 
 Anpassen des Formats: Die Anpassungen können nur durch die SUB vorgenommen werden.
+
+_____
+# FE-Rechtemanagement
